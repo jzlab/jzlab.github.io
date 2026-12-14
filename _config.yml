@@ -1,1 +1,22 @@
-theme: jekyll-theme-dinky
+title: jZ Lab
+tagline: Neuroscience × Machine Learning
+description: We study eyes and brains to help us make better machine learning algorithms and we use machine learning to help us understand eye and brain function.
+url: https://jzlab.org
+baseurl: ""
+
+# --- Lab details (leave blank to hide) ---
+pi: Joel Zylberberg
+email: ""          # TODO: lab contact email
+institution: Jules Stein Eye Institute, UCLA
+address: Los Angeles, CA        # TODO: add building, room and street address
+map_url: https://www.google.com/maps/search/?api=1&query=Jules+Stein+Eye+Institute+UCLA
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
