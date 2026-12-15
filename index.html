@@ -1,0 +1,107 @@
+---
+layout: default
+eye: true
+---
+<section class="hero sky">
+  <div class="container">
+    <div class="glass hero-panel">
+      <div class="hero-text">
+        <h1 class="sr">{{ site.title }}: {{ site.tagline }}</h1>
+        <p class="hero-lede">{{ site.description }}</p>
+        <p class="hero-where">
+          <span class="pin" aria-hidden="true"></span><a href="{{ site.map_url }}">{{ site.institution }}</a> · {{ site.address }}
+        </p>
+        <p class="btns">
+          <a class="btn gel" href="{{ '/research.html' | relative_url }}">Explore our research</a>
+          <a class="btn gel or" href="{{ '/contact.html' | relative_url }}">Contact us</a>
+        </p>
+      </div>
+      <div class="eye-wrap">
+        <div class="eye" role="img" aria-label="A glossy cartoon eye that watches your cursor">
+          <div class="iris"></div>
+          <div class="lid"></div>
+        </div>
+        <p class="eye-cap"><button class="laser-toggle" type="button" aria-pressed="true">laser: on</button></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container sec">
+  <h2 class="sec-h">What we work on</h2>
+  {% assign brain = site.data.research | where: "side", "brain" %}
+  {% assign ml = site.data.research | where: "side", "ml" %}
+  <div class="loop">
+    <div class="loop-side">
+      <div class="loop-head">
+        {% include orb.html icon="eye" color="blue" %}
+        <h3>Eyes &amp; brains</h3>
+      </div>
+      <ul class="loop-list">
+        {% for r in brain %}
+        <li><a href="{{ '/research.html#' | append: r.id | relative_url }}"><b>{{ r.title }}</b><span>{% include t.html v=r.short %}</span></a></li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="loop-arrows" aria-hidden="true">
+      <div class="arrow gel"><span>inspire better algorithms</span><i>→</i></div>
+      <div class="arrow gel or"><i>←</i><span>help explain the brain</span></div>
+    </div>
+
+    <div class="loop-side">
+      <div class="loop-head">
+        {% include orb.html icon="network" color="charcoal" %}
+        <h3>Machine learning</h3>
+      </div>
+      <ul class="loop-list">
+        {% for r in ml %}
+        <li><a href="{{ '/research.html#' | append: r.id | relative_url }}"><b>{{ r.title }}</b><span>{% include t.html v=r.short %}</span></a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  <p class="sr">Eyes and brains inspire better machine learning algorithms, and machine learning helps explain eye and brain function.</p>
+</section>
+
+{% if site.data.publications %}{% assign featured = site.data.publications | where: "featured", true | where_exp: "p", "p.hidden != true" | first %}{% endif %}
+<section class="container sec">
+  <div class="two{% unless featured %} solo{% endunless %}">
+    <div>
+      <h2 class="sec-h">From the lab notebook</h2>
+      <div class="notebook">
+        {% if site.data.news and site.data.news.size > 0 %}
+        <ul>
+          {% for n in site.data.news limit: 3 %}
+          <li>
+            <time class="date gel" datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%b %Y" }}</time>
+            <span>{% if n.link %}<a href="{{ n.link | relative_url }}">{{ n.text }}</a>{% else %}{{ n.text }}{% endif %}{% if forloop.first %} <b class="new">NEW</b>{% endif %}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="empty">No news yet.</p>
+        {% endif %}
+      </div>
+      {% if site.data.news.size > 3 %}<p class="more"><a href="{{ '/news.html' | relative_url }}">All news →</a></p>{% endif %}
+    </div>
+    {% if featured %}
+    <div>
+      <h2 class="sec-h">Featured paper</h2>
+      <article class="paper">
+        {% if featured.figure %}<img class="fig" src="{{ featured.figure | prepend: '/assets/img/' | relative_url }}" alt="Figure from {{ featured.title }}">{% endif %}
+        <div class="paper-bd">
+          <h3>{{ featured.title }}</h3>
+          <p class="pub-meta">{{ featured.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }} · <i>{{ featured.venue }}</i>, {{ featured.year }}</p>
+          <p class="tags">
+            {% for l in featured.links %}{% if l[1] and l[1] != "" %}
+              {% case l[0] %}{% when "code" %}{% assign tone = "ch" %}{% when "preprint" %}{% assign tone = "or" %}{% else %}{% assign tone = "" %}{% endcase %}
+              <a class="tag gel {{ tone }}" href="{{ l[1] }}">{{ l[0] | upcase }}</a>
+            {% endif %}{% endfor %}
+          </p>
+        </div>
+      </article>
+    </div>
+    {% endif %}
+  </div>
+</section>

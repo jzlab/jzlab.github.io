@@ -1,0 +1,30 @@
+{% assign p = include.person %}
+{% case p.group %}
+  {% when "pi" %}{% assign tone = "" %}
+  {% when "postdoc" %}{% assign tone = "or" %}
+  {% when "grad" %}{% assign tone = "" %}
+  {% else %}{% assign tone = "ch" %}
+{% endcase %}
+<article class="card{% if p.group == 'alumni' %} alum{% endif %}">
+  <h3 class="card-top gel {{ tone }}">{{ p.name }}</h3>
+  {% if p.group == "pi" %}<span class="burst rank" aria-label="Principal investigator">PI</span>{% endif %}
+  {% if p.group == "alumni" %}<span class="burst rank grad">Grad-<br>uated!</span>{% endif %}
+  <div class="pic">
+    {% if p.photo %}<img src="{{ '/assets/img/people/' | append: p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">
+    {% else %}{% assign parts = p.name | split: " " %}<span aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>{% endif %}
+  </div>
+  <dl>
+    {% if p.role %}<dt>Role</dt><dd>{% include t.html v=p.role %}</dd>{% endif %}
+    {% if p.program %}<dt>Program</dt><dd>{% include t.html v=p.program %}</dd>{% endif %}
+    {% if p.institution %}<dt>School</dt><dd>{% include t.html v=p.institution %}</dd>{% endif %}
+    {% if p.since %}<dt>Since</dt><dd>{% include t.html v=p.since %}</dd>{% endif %}
+    {% if p.studies %}<dt>Studies</dt><dd>{% include t.html v=p.studies %}</dd>{% endif %}
+    {% if p.now_at %}<dt>Now at</dt><dd>{% include t.html v=p.now_at %}</dd>{% endif %}
+    {% if p.fun_fact %}<dt>Fun fact</dt><dd>{% include t.html v=p.fun_fact %}</dd>{% endif %}
+  </dl>
+  {% if p.links %}
+  <p class="card-links">
+    {% for l in p.links %}<a href="{{ l[1] }}">{{ l[0] }}</a>{% endfor %}
+  </p>
+  {% endif %}
+</article>

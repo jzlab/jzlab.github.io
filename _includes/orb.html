@@ -1,0 +1,9 @@
+<span class="orb orb-{{ include.color | default: 'blue' }}" aria-hidden="true">
+{% case include.icon %}
+{% when "eye" %}<svg viewBox="0 0 30 30"><path d="M2 15c4-6.5 8-9 13-9s9 2.5 13 9c-4 6.5-8 9-13 9S6 21.5 2 15z"/><circle cx="15" cy="15" r="4.5"/></svg>
+{% when "neuron" %}<svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="4"/><path d="M15 11V3M18.5 13l7-5M18.5 17l6 6M11.5 17l-7 5M11.5 13l-8-3M15 19v8"/></svg>
+{% when "wave" %}<svg viewBox="0 0 30 30"><path d="M2 15c2.5-7 5-7 7 0s4.5 7 7 0 4.5-7 7 0 3.5 4 5 4"/></svg>
+{% when "compare" %}<svg viewBox="0 0 30 30"><circle cx="11" cy="15" r="7.5"/><circle cx="19" cy="15" r="7.5"/></svg>
+{% else %}<svg viewBox="0 0 30 30"><circle cx="6" cy="9" r="2.5"/><circle cx="6" cy="21" r="2.5"/><circle cx="15" cy="15" r="2.5"/><circle cx="24" cy="9" r="2.5"/><circle cx="24" cy="21" r="2.5"/><path d="M8 10l5 4M8 20l5-4M17 14l5-4M17 16l5 4"/></svg>
+{% endcase %}
+</span>

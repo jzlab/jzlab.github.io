@@ -1,0 +1,16 @@
+# Code projects. id becomes the anchor (code.html#id).
+# The old site had a separate page for each of the first two; their downloads still need moving here.
+
+- id: sailnet
+  name: SAILnet
+  summary: "TODO: one-line summary (moved from the old sailcodes.html)."
+  language: ""
+  links:
+    code: ""   # TODO: GitHub repo or download link
+
+- id: retina
+  name: Retina model
+  summary: "TODO: one-line summary (moved from the old oodscodes.html)."
+  language: ""
+  links:
+    code: ""   # TODO

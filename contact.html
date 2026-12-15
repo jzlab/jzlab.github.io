@@ -1,0 +1,31 @@
+---
+layout: default
+title: Contact
+redirect_from:
+  - /join.html
+---
+<header class="page-head">
+  <div class="container">
+    <h1>Contact</h1>
+    <p>Questions about our work, collaborations, or working with us: get in touch.</p>
+  </div>
+</header>
+
+<div class="container sec contact-grid">
+  <section class="paper">
+    <div class="paper-bd">
+      <h2>Email</h2>
+      <p>{{ site.pi }}, Principal investigator</p>
+      <p class="big">{% if site.email != "" %}<b>{{ site.email }}</b>{% else %}<span class="todo">TODO: set email in _config.yml</span>{% endif %}</p>
+      <p class="pub-meta">If you're writing about working with us, tell us what you'd like to work on and include a CV.</p>
+    </div>
+  </section>
+
+  <section class="paper">
+    <div class="paper-bd">
+      <h2>Find us</h2>
+      <p class="where"><span class="pin" aria-hidden="true"></span><span><b>{{ site.institution }}</b><br>{{ site.address }}</span></p>
+      <p class="tags"><a class="tag gel" href="{{ site.map_url }}">OPEN IN MAPS</a></p>
+    </div>
+  </section>
+</div>

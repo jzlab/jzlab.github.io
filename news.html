@@ -1,0 +1,23 @@
+---
+layout: default
+title: News
+---
+<header class="page-head">
+  <div class="container">
+    <h1>News</h1>
+    <p>Everything from the lab notebook.</p>
+  </div>
+</header>
+
+<div class="container sec prose-wrap">
+  <div class="notebook">
+    <ul>
+      {% for n in site.data.news %}
+      <li>
+        <time class="date gel" datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%b %Y" }}</time>
+        <span>{% if n.link %}<a href="{{ n.link | relative_url }}">{{ n.text }}</a>{% else %}{{ n.text }}{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>

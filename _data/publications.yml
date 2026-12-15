@@ -1,0 +1,486 @@
+# Publications, any order (the page sorts by year, newest first).
+#
+# selected: true  → gets a ★ and appears under "Selected"
+# featured: true  → shown on the homepage (the first featured entry is used)
+# figure: optional image in assets/img/ for the homepage card
+# theme: optional research theme id (retina | coding | ml) → listed under that theme on the Research page
+# Wrap lab members' names in **double asterisks** to bold them.
+# hidden: true    → kept in the file but not shown (use this to stop the weekly updater re-adding a paper)
+#
+# A GitHub Action checks OpenAlex every Monday and opens a pull request that appends
+# any new papers to the end of this file. It never changes entries already here.
+#
+# - title: A sparse coding model with ...
+#   authors: "**Doe J**, **Zylberberg J**"
+#   theme: coding
+#   venue: PLoS Computational Biology
+#   year: 2011
+#   selected: true
+#   featured: false
+#   links:
+#     pdf: https://...
+#     code: /code.html#sailnet
+#     preprint: https://www.biorxiv.org/...
+
+# Added automatically from OpenAlex on 2026-12-14. Check authors, venues and links.
+- title: Designing stimuli for non-invasive, cell-type-specific manipulation of retinal ganglion cell activity
+  authors: Ghazavi N, Idrees S, Raval VM, Manookin MB, Rieke FM, Field GD, **Zylberberg J**
+  venue: bioRxiv
+  year: 2026
+  links:
+    paper: https://doi.org/10.64898/2026.09.30.755721
+    pdf: https://www.biorxiv.org/content/biorxiv/early/2026/10/07/2026.09.30.755721.full.pdf
+  openalex: W7220994519
+- title: Increased activity without changes in coupling between somata and apical dendrites during visual mismatches
+  authors: Henley TM, Tindall J, Pina JE, Pogodin R, Caldejon S, Orlova N, Amaya AM, Bawany A, Grasso C, Groblewski PA, Ha V, Han W, Johnson T, Naidoo R, Nguyen K, Seid S, Suarez L, Swapp J, Waughman X, Wilkes J, Williford A, Young A, Lecoq JA, **Zylberberg J**, Richards BA
+  venue: bioRxiv
+  year: 2026
+  links:
+    paper: https://doi.org/10.64898/2026.11.04.764139
+    pdf: https://www.biorxiv.org/content/biorxiv/early/2026/11/05/2026.11.04.764139.full.pdf
+  openalex: W7225326895
+- title: Increasing Width Allows Greedy Layer-wise Training to Rival End-to-End Backpropagation in Self-Supervised Learning
+  authors: Mansur S, **Zylberberg J**
+  venue: PubMed Central
+  year: 2026
+  links:
+    paper: https://doi.org/10.48550/arxiv.2610.00753
+    pdf: https://pmc.ncbi.nlm.nih.gov/articles/PMC13648819/pdf/nihpp-2610.00753v1.pdf
+    preprint: https://arxiv.org/abs/2610.00753
+  openalex: W7216087459
+- title: Signal-Noise Factorization Isolates Nuisance Variation into Removable Subspaces
+  authors: Kirti S, **Zylberberg J**
+  venue: arXiv
+  year: 2026
+  links:
+    paper: https://doi.org/10.48550/arxiv.2610.00751
+    pdf: https://arxiv.org/pdf/2610.00751
+    preprint: https://arxiv.org/abs/2610.00751
+  openalex: W7216169538
+- title: Evaluating the Systematic Reasoning Abilities of Large Language Models through Graph Coloring
+  authors: Heyman A, **Zylberberg J**
+  venue: arXiv
+  year: 2025
+  links:
+    paper: https://doi.org/10.48550/arxiv.2502.07087
+    pdf: https://arxiv.org/pdf/2502.07087
+    preprint: http://arxiv.org/abs/2502.07087
+  openalex: W4407424147
+- title: How to optimize neuroscience data utilization and experiment design for advancing brain models of visual and linguistic cognition?
+  authors: Tuckute G, Finzi D, Margalit E, Yates JL, **Zylberberg J**, Fyshe A, Chung S, Fedorenko EG, Kriegeskorte N, Grill-Spector K, Kar K
+  venue: Neurons Behavior Data analysis and Theory
+  year: 2025
+  links:
+    paper: https://doi.org/10.51628/001c.127807
+    preprint: http://arxiv.org/abs/2401.03376
+  openalex: W4406097181
+- title: Reasoning Large Language Model Errors Arise from Hallucinating Critical Problem Features
+  authors: Heyman A, **Zylberberg J**
+  venue: arXiv
+  year: 2025
+  links:
+    paper: https://doi.org/10.48550/arxiv.2505.12151
+    pdf: https://arxiv.org/pdf/2505.12151
+    preprint: http://arxiv.org/abs/2505.12151
+  openalex: W4417098252
+- title: Biophysical neural adaptation mechanisms enable artificial neural networks to capture dynamic retinal computation
+  authors: Idrees S, Manookin MB, Rieke FM, Field GD, **Zylberberg J**
+  venue: Nature Communications
+  year: 2024
+  links:
+    paper: https://doi.org/10.1038/s41467-024-50114-5
+    pdf: https://www.nature.com/articles/s41467-024-50114-5.pdf
+    preprint: https://doi.org/10.1101/2023.06.20.545728
+  openalex: W4400698005
+- title: Correcting Biased Centered Kernel Alignment Measures in Biological and Artificial Neural Networks
+  authors: Murphy A, **Zylberberg J**, Fyshe A
+  venue: arXiv
+  year: 2024
+  links:
+    paper: https://doi.org/10.48550/arxiv.2405.01012
+    pdf: https://arxiv.org/pdf/2405.01012
+    preprint: http://arxiv.org/abs/2405.01012
+  openalex: W4396651016
+- title: Fine Granularity Is Critical for Intelligent Neural Network Pruning
+  authors: Heyman A, **Zylberberg J**
+  venue: Neural Computation
+  year: 2024
+  links:
+    paper: https://doi.org/10.1162/neco_a_01717
+    pdf: https://yorkspace.library.yorku.ca/bitstreams/a758a378-2f44-4615-bc27-69e346004c33/download
+  openalex: W4403243348
+- title: Should I stay or should I go? Generalized marginal value theorem with temporal discounting
+  authors: '**Zylberberg J**'
+  venue: bioRxiv
+  year: 2024
+  links:
+    paper: https://doi.org/10.1101/2024.10.28.620618
+    pdf: https://www.biorxiv.org/content/biorxiv/early/2024/10/28/2024.10.28.620618.full.pdf
+  openalex: W4403820105
+- title: Stimulus type shapes the topology of cellular functional networks in mouse visual cortex
+  authors: Tang D, **Zylberberg J**, Jia X, Choi H
+  venue: Nature Communications
+  year: 2024
+  links:
+    paper: https://doi.org/10.1038/s41467-024-49704-0
+    preprint: https://doi.org/10.1101/2023.07.03.547364
+  openalex: W4400447672
+- title: Identifying Shared Decodable Concepts in the Human Brain Using Image-Language Foundation Models
+  authors: Efird C, Murphy A, **Zylberberg J**, Fyshe A
+  venue: arXiv
+  year: 2023
+  links:
+    paper: https://doi.org/10.48550/arxiv.2306.03375
+    pdf: https://arxiv.org/pdf/2306.03375
+    preprint: http://arxiv.org/abs/2306.03375
+  openalex: W4379919662
+- title: Responses to Pattern-Violating Visual Stimuli Evolve Differently Over Days in Somata and Distal Apical Dendrites
+  authors: Gillon CJ, Pina JE, Lecoq JA, Ahmed R, Billeh YN, Caldejon S, Groblewski PA, Henley TM, Kato I, Lee E, Luviano J, Mace KD, Nayan C, Nguyen TV, North K, Perkins J, Seid S, Valley MT, Williford A, Bengio Y, Lillicrap T, Richards BA, **Zylberberg J**
+  venue: Journal of Neuroscience
+  year: 2023
+  links:
+    paper: https://doi.org/10.1523/jneurosci.1009-23.2023
+    pdf: https://www.jneurosci.org/content/jneuro/early/2023/11/13/JNEUROSCI.1009-23.2023.full.pdf
+    preprint: https://doi.org/10.1101/2021.01.15.426915
+  openalex: W4388857379
+- title: Towards automated sleep-stage classification for adaptive deep brain stimulation targeting sleep in patients with Parkinson’s disease
+  authors: Carver K, Saltoun K, Christensen E, Abosch A, **Zylberberg J**, Thompson JA
+  venue: Communications Engineering
+  year: 2023
+  links:
+    paper: https://doi.org/10.1038/s44172-023-00150-8
+    pdf: https://www.nature.com/articles/s44172-023-00150-8.pdf
+  openalex: W4390057178
+- title: Cellular and Synaptic Mechanisms That Differentiate Mitral Cells and Superficial Tufted Cells Into Parallel Output Channels in the Olfactory Bulb
+  authors: Jones ST, **Zylberberg J**, Schoppa NE
+  venue: Frontiers in Cellular Neuroscience
+  year: 2020
+  links:
+    paper: https://doi.org/10.3389/fncel.2020.614377
+    pdf: https://www.frontiersin.org/articles/10.3389/fncel.2020.614377/pdf
+  openalex: W3116123801
+- title: Global Motion Processing by Populations of Direction-Selective Retinal Ganglion Cells
+  authors: Cafaro J, **Zylberberg J**, Field GD
+  venue: Journal of Neuroscience
+  year: 2020
+  links:
+    paper: https://doi.org/10.1523/jneurosci.0564-20.2020
+    pdf: https://www.jneurosci.org/content/jneuro/40/30/5807.full.pdf
+    preprint: https://doi.org/10.1101/572438
+  openalex: W3036614154
+- title: Ignoring correlated activity causes a failure of retinal population codes
+  authors: Ruda K, **Zylberberg J**, Field GD
+  venue: Nature Communications
+  year: 2020
+  links:
+    paper: https://doi.org/10.1038/s41467-020-18436-2
+    pdf: https://www.nature.com/articles/s41467-020-18436-2.pdf
+    preprint: https://doi.org/10.1101/2019.12.18.881201
+  openalex: W3085995286
+- title: Improved object recognition using neural networks trained to mimic the brain’s statistical properties
+  authors: Federer C, Xu H, Fyshe A, **Zylberberg J**
+  venue: Neural Networks
+  year: 2020
+  links:
+    paper: https://doi.org/10.1016/j.neunet.2020.07.013
+    pdf: https://arxiv.org/pdf/1905.10679
+    preprint: http://arxiv.org/abs/1905.10679
+  openalex: W3042686217
+- title: Models of primate ventral stream that categorize and visualize images
+  authors: Christensen E, **Zylberberg J**
+  venue: bioRxiv
+  year: 2020
+  links:
+    paper: https://doi.org/10.1101/2020.02.21.958488
+    pdf: https://www.biorxiv.org/content/biorxiv/early/2020/12/08/2020.02.21.958488.full.pdf
+  openalex: W3007891106
+- title: A deep learning framework for neuroscience
+  authors: Richards BA, Lillicrap T, Beaudoin P, Bengio Y, Bogacz R, Christensen AJ, Clopath C, Costa RP, Berker AOD, Ganguli S, Gillon CJ, Hafner D, Kepecs Á, Kriegeskorte N, Latham PE, Lindsay GW, Miller KD, Naud R, Pack CC, Poirazi P, Roelfsema PR, Sacramento J, Saxe A, Scellier B, Schapiro AC, Senn W, Wayne G, Yamins DLK, Zenke F, **Zylberberg J**, Thérien D, Kording KP
+  venue: Nature Neuroscience
+  year: 2019
+  links:
+    paper: https://doi.org/10.1038/s41593-019-0520-2
+  openalex: W2978368159
+- title: Spatial representations in the superior colliculus are modulated by competition among targets
+  authors: Lintz MJ, Essig J, **Zylberberg J**, Felsen G
+  venue: Neuroscience
+  year: 2019
+  links:
+    paper: https://doi.org/10.1016/j.neuroscience.2019.04.002
+    pdf: https://www.sciencedirect.com/science/article/am/pii/S0306452219302404
+  openalex: W2937066697
+- title: 'The language of the brain: real-world neural population codes'
+  authors: Pruszynski JA, **Zylberberg J**
+  venue: Current Opinion in Neurobiology
+  year: 2019
+  links:
+    paper: https://doi.org/10.1016/j.conb.2019.06.005
+  openalex: W2963062788
+- title: Transformation of population code from dLGN to V1 facilitates linear decoding
+  authors: Cayco-Gajic NA, Durand S, Buice MA, Iyer R, Reid C, **Zylberberg J**, Shea‐Brown E
+  venue: bioRxiv
+  year: 2019
+  links:
+    paper: https://doi.org/10.1101/826750
+    pdf: https://www.biorxiv.org/content/biorxiv/early/2019/11/04/826750.full.pdf
+  openalex: W2986845690
+- title: Using deep learning to probe the neural code for images in primary visual cortex
+  authors: Kindel W, Christensen E, **Zylberberg J**
+  venue: Journal of Vision
+  year: 2019
+  links:
+    paper: https://doi.org/10.1167/19.4.29
+    preprint: http://arxiv.org/abs/1706.06208
+  openalex: W2963138386
+- title: A Moment-Based Maximum Entropy Model for Fitting Higher-Order Interactions in Neural Data
+  authors: Cayco-Gajic NA, **Zylberberg J**, Shea‐Brown E
+  venue: Entropy
+  year: 2018
+  links:
+    paper: https://doi.org/10.3390/e20070489
+    pdf: https://www.mdpi.com/1099-4300/20/7/489/pdf?version=1529732670
+    preprint: https://doi.org/10.1101/353656
+  openalex: W2952583696
+- title: A self-organizing short-term dynamical memory network
+  authors: Federer C, **Zylberberg J**
+  venue: Neural Networks
+  year: 2018
+  links:
+    paper: https://doi.org/10.1016/j.neunet.2018.06.008
+    pdf: https://www.sciencedirect.com/science/article/pii/S0893608018301904/pdf
+    preprint: https://doi.org/10.1101/144683
+  openalex: W2808928629
+- title: Inferring sleep stage from local field potentials recorded in the subthalamic nucleus of Parkinson's patients
+  authors: Christensen E, Abosch A, Thompson JA, **Zylberberg J**
+  venue: Journal of Sleep Research
+  year: 2018
+  links:
+    paper: https://doi.org/10.1111/jsr.12806
+  openalex: W2904658123
+- title: 'Mechanisms of Persistent Activity in Cortical Circuits: Possible Neural Substrates for Working Memory'
+  authors: '**Zylberberg J**, Strowbridge BW'
+  venue: Annual Review of Neuroscience
+  year: 2017
+  links:
+    paper: https://doi.org/10.1146/annurev-neuro-070815-014006
+  openalex: W2617413315
+- title: Robust information propagation through noisy neural circuits
+  authors: '**Zylberberg J**, Pouget A, Latham PE, Shea‐Brown E'
+  venue: PLoS Computational Biology
+  year: 2017
+  links:
+    paper: https://doi.org/10.1371/journal.pcbi.1005497
+    pdf: https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1005497&type=printable
+    preprint: http://arxiv.org/abs/1608.05706
+  openalex: W2516598420
+- title: The role of untuned neurons in sensory information coding
+  authors: '**Zylberberg J**'
+  venue: bioRxiv
+  year: 2017
+  links:
+    paper: https://doi.org/10.1101/134379
+    pdf: https://www.biorxiv.org/content/biorxiv/early/2018/05/30/134379.full.pdf
+  openalex: W3100682276
+- title: Direction-Selective Circuits Shape Noise to Ensure a Precise Population Code
+  authors: '**Zylberberg J**, Cafaro J, Turner MH, Shea‐Brown E, Rieke FM'
+  venue: Neuron
+  year: 2016
+  links:
+    paper: https://doi.org/10.1016/j.neuron.2015.11.019
+    pdf: https://www.cell.com/article/S0896627315010259/pdf
+  openalex: W2252248415
+- title: Curvature of dendritic nonlinearities modulates higher-order spiking correlations
+  authors: Cayco-Gajic NA, **Zylberberg J**, Shea‐Brown E
+  venue: BMC Neuroscience
+  year: 2015
+  links:
+    paper: https://doi.org/10.1186/1471-2202-16-s1-p227
+    pdf: https://bmcneurosci.biomedcentral.com/track/pdf/10.1186/1471-2202-16-S1-P227
+  openalex: W2267344824
+- title: Dynamics of robust pattern separability in the hippocampal dentate gyrus
+  authors: '**Zylberberg J**, Hyde RA, Strowbridge BW'
+  venue: Hippocampus
+  year: 2015
+  links:
+    paper: https://doi.org/10.1002/hipo.22546
+    pdf: https://pmc.ncbi.nlm.nih.gov/articles/PMC5546763/pdf/nihms731861.pdf
+  openalex: W2149553122
+- title: Input nonlinearities can shape beyond-pairwise correlations and improve information transmission by neural populations
+  authors: '**Zylberberg J**, Shea‐Brown E'
+  venue: Physical Review E
+  year: 2015
+  links:
+    paper: https://doi.org/10.1103/physreve.92.062707
+    pdf: https://arxiv.org/pdf/1212.3549
+    preprint: http://arxiv.org/abs/1212.3549
+  openalex: W1839788572
+- title: Limited range correlations, when modulated by firing rate, can substantially improve neural population coding
+  authors: '**Zylberberg J**, Cafaro J, Turner MH, Rieke FM, Shea‐Brown E'
+  venue: BMC Neuroscience
+  year: 2015
+  links:
+    paper: https://doi.org/10.1186/1471-2202-16-s1-o16
+    pdf: https://bmcneurosci.biomedcentral.com/track/pdf/10.1186/1471-2202-16-S1-O16
+  openalex: W2275251655
+- title: Triplet correlations among similarly tuned cells impact population coding
+  authors: Cayco-Gajic NA, **Zylberberg J**, Shea‐Brown E
+  venue: Frontiers in Computational Neuroscience
+  year: 2015
+  links:
+    paper: https://doi.org/10.3389/fncom.2015.00057
+    pdf: https://www.frontiersin.org/articles/10.3389/fncom.2015.00057/pdf
+    preprint: http://arxiv.org/abs/1412.0363
+  openalex: W1590953333
+- title: 'The Sign Rule and Beyond: Boundary Effects, Flexibility, and Noise Correlations in Neural Population Codes'
+  authors: Hu Y, **Zylberberg J**, Shea‐Brown E
+  venue: PLoS Computational Biology
+  year: 2014
+  links:
+    paper: https://doi.org/10.1371/journal.pcbi.1003469
+    pdf: https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003469&type=printable
+    preprint: http://arxiv.org/abs/1307.3235
+  openalex: W2022542617
+- title: When does recurrent connectivity improve neural population coding?
+  authors: '**Zylberberg J**, Shea‐Brown E'
+  venue: BMC Neuroscience
+  year: 2014
+  links:
+    paper: https://doi.org/10.1186/1471-2202-15-s1-p49
+    pdf: https://bmcneurosci.biomedcentral.com/counter/pdf/10.1186/1471-2202-15-S1-P49
+  openalex: W2075368499
+- title: Consistency requirements determine optimal noise correlations in neural populations
+  authors: '**Zylberberg J**, Turner MH, Hu Y, Cafaro J, Schwartz GW, Rieke FM, Shea‐Brown E'
+  venue: BMC Neuroscience
+  year: 2013
+  links:
+    paper: https://doi.org/10.1186/1471-2202-14-s1-f1
+    pdf: https://bmcneurosci.biomedcentral.com/track/pdf/10.1186/1471-2202-14-S1-F1
+  openalex: W2060202270
+- title: How efficient coding of binocular disparity statistics in the primary visual cortex influences eye rotation strategy
+  authors: Marzen S, **Zylberberg J**, DeWeese MR
+  venue: BMC Neuroscience
+  year: 2013
+  links:
+    paper: https://doi.org/10.1186/1471-2202-14-s1-o7
+    pdf: https://bmcneurosci.biomedcentral.com/track/pdf/10.1186/1471-2202-14-S1-O7
+  openalex: W1781651273
+- title: Inhibitory Interneurons Decorrelate Excitatory Cells to Drive Sparse Code Formation in a Spiking Model of V1
+  authors: King PD, **Zylberberg J**, DeWeese MR
+  venue: Journal of Neuroscience
+  year: 2013
+  links:
+    paper: https://doi.org/10.1523/jneurosci.4188-12.2013
+  openalex: W2025539936
+- title: Modified visuomotor optimization theory to explain Listing's Law
+  authors: Marzen S, **Zylberberg J**, DeWeese MR
+  venue: Journal of Vision
+  year: 2013
+  links:
+    paper: https://doi.org/10.1167/13.9.519
+  openalex: W1977173561
+- title: Sparse Coding Models Can Exhibit Decreasing Sparseness while Learning Sparse Codes for Natural Images
+  authors: '**Zylberberg J**, DeWeese MR'
+  venue: PLoS Computational Biology
+  year: 2013
+  links:
+    paper: https://doi.org/10.1371/journal.pcbi.1003182
+    pdf: https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1003182&type=printable
+  openalex: W2091703501
+- title: 'Dead leaves and the dirty ground: Low-level image statistics in transmissive and occlusive imaging environments'
+  authors: '**Zylberberg J**, Pfau D, DeWeese MR'
+  venue: Physical Review E
+  year: 2012
+  links:
+    paper: https://doi.org/10.1103/physreve.86.066112
+    pdf: https://arxiv.org/pdf/1209.3277
+    preprint: http://arxiv.org/abs/1209.3277
+  openalex: W1964837429
+- title: Inhibitory interneurons enable sparse code formation in a spiking circuit model of V1
+  authors: King PD, **Zylberberg J**, DeWeese MR
+  venue: BMC Neuroscience
+  year: 2012
+  links:
+    paper: https://doi.org/10.1186/1471-2202-13-s1-p148
+    pdf: https://bmcneurosci.biomedcentral.com/track/pdf/10.1186/1471-2202-13-S1-P148
+  openalex: W2143492881
+- title: A Sparse Coding Model with Synaptically Local Plasticity and Spiking Neurons Can Account for the Diverse Shapes of V1 Simple Cell Receptive Fields
+  authors: '**Zylberberg J**, Murphy JT, DeWeese MR'
+  venue: PLoS Computational Biology
+  year: 2011
+  links:
+    paper: https://doi.org/10.1371/journal.pcbi.1002250
+    pdf: https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1002250&type=printable
+    preprint: http://arxiv.org/abs/1109.2239
+  openalex: W2133128597
+- title: Forming cooperative representations via solipsistic synaptic plasticity rules
+  authors: '**Zylberberg J**, DeWeese MR'
+  venue: BMC Neuroscience
+  year: 2011
+  links:
+    paper: https://doi.org/10.1186/1471-2202-12-s1-p69
+    pdf: https://bmcneurosci.biomedcentral.com/counter/pdf/10.1186/1471-2202-12-S1-P69
+  openalex: W1970058978
+- title: How Should Prey Animals Respond to Uncertain Threats?
+  authors: '**Zylberberg J**, DeWeese MR'
+  venue: Frontiers in Computational Neuroscience
+  year: 2011
+  links:
+    paper: https://doi.org/10.3389/fncom.2011.00020
+    pdf: https://www.frontiersin.org/articles/10.3389/fncom.2011.00020/pdf
+    preprint: http://arxiv.org/abs/1104.3805
+  openalex: W2131124519
+
+# Added automatically from OpenAlex on 2026-12-14. Check authors, venues and links.
+- title: Cosmological Tests of General Relativity with Future Tomographic Surveys
+  authors: Zhao G, Pogosian L, Silvestri A, **Zylberberg J**
+  venue: Physical Review Letters
+  year: 2009
+  links:
+    paper: https://doi.org/10.1103/physrevlett.103.241301
+    pdf: https://arxiv.org/pdf/0905.1326
+    preprint: http://arxiv.org/abs/0905.1326
+  openalex: W1989691804
+- title: Searching for modified growth patterns with tomographic surveys
+  authors: Zhao G, Pogosian L, Silvestri A, **Zylberberg J**
+  venue: Physical review. D. Particles, fields, gravitation, and cosmology/Physical review. D. Particles and fields
+  year: 2009
+  links:
+    paper: https://doi.org/10.1103/physrevd.79.083513
+    pdf: https://arxiv.org/pdf/0809.3791
+    preprint: http://arxiv.org/abs/0809.3791
+  openalex: W2108231409
+- title: Improvements of the DRAGON recoil separator at ISAC
+  authors: Vockenhuber C, Buchmann L, Caggiano JA, Chen AA, D’Auria JM, Davis CA, Greife U, Hussein A, Hutcheon DA, Ottewell DF, Ouellet C, Parikh A, Pearson J, Ruiz C, Ruprecht G, Trinczek M, **Zylberberg J**
+  venue: Nuclear Instruments and Methods in Physics Research Section B Beam Interactions with Materials and Atoms
+  year: 2008
+  links:
+    paper: https://doi.org/10.1016/j.nimb.2008.05.146
+  openalex: W2046088447
+- title: 'Bismuth Aluminate: A New High-TCLead-Free Piezo-/ferroelectric'
+  authors: '**Zylberberg J**, Belik AА, Takayama‐Muromachi E, Ye Z'
+  venue: Chemistry of Materials
+  year: 2007
+  links:
+    paper: https://doi.org/10.1021/cm071830f
+  openalex: W2951712299
+- title: Temperature dependence of the capacitance of a ferroelectric material
+  authors: Bechhoefer J, Deng Y, **Zylberberg J**, Lei C, Ye Z
+  venue: American Journal of Physics
+  year: 2007
+  links:
+    paper: https://doi.org/10.1119/1.2723801
+  openalex: W2043222058
+- title: Charge-state distributions after radiative capture of helium nuclei by a carbon beam
+  authors: '**Zylberberg J**, Hutcheon DA, Buchmann L, Caggiano JA, Hannes W, Hussein A, O’Connor E, Ottewell DF, Pearson J, Ruiz C, Ruprecht G, Trinczek M, Vockenhuber C'
+  venue: Nuclear Instruments and Methods in Physics Research Section B Beam Interactions with Materials and Atoms
+  year: 2006
+  links:
+    paper: https://doi.org/10.1016/j.nimb.2006.09.019
+  openalex: W2027463876
+- title: Improved dielectric properties of bismuth-doped LaAlO3
+  authors: '**Zylberberg J**, Ye Z'
+  venue: Journal of Applied Physics
+  year: 2006
+  links:
+    paper: https://doi.org/10.1063/1.2358827
+  openalex: W2001468955

@@ -11,6 +11,12 @@ institution: Jules Stein Eye Institute, UCLA
 address: Los Angeles, CA        # TODO: add building, room and street address
 map_url: https://www.google.com/maps/search/?api=1&query=Jules+Stein+Eye+Institute+UCLA
 
+# Where the weekly publications updater (.github/workflows/update-publications.yml) looks for papers.
+publications_source:
+  orcid: 0000-0002-8208-5698
+  openalex_author: A5028769863
+  min_year: 0      # set to a year (e.g. 2010) to skip papers older than that
+
 plugins:
   - jekyll-redirect-from
   - jekyll-sitemap

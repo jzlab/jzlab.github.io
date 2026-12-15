@@ -1,0 +1,1 @@
+{% capture v %}{{ include.v }}{% endcapture %}{% if v contains "TODO" %}<span class="todo">{{ v }}</span>{% else %}{{ v }}{% endif %}

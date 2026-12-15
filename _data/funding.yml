@@ -1,0 +1,60 @@
+# Funders, shown as a rotating logo strip on the Research page and by short name
+# in the footer. Grants show when hovering a logo. Moved over from the old funding.html.
+#
+# - name: Full funder name
+#   short: Short name for the footer
+#   url: https://...
+#   logo: file in assets/img/funders/ (trim white space around the logo)
+#   grants:
+#     - Grant or award name
+
+- name: National Institutes of Health
+  short: NIH
+  logo: nih.jpg
+  url: https://www.nih.gov
+  grants:
+    - National Eye Institute R01 Grant
+    - BRAIN Initiative UH3 Grant
+
+- name: Natural Sciences and Engineering Research Council of Canada
+  short: NSERC
+  logo: nserc.jpg
+  url: https://www.nserc-crsng.gc.ca
+  grants:
+    - Discovery Grant
+
+- name: Canada Research Chairs Program
+  short: Canada Research Chairs
+  logo: canada-research-chairs.jpg
+  url: https://www.chairs-chaires.gc.ca/home-accueil-eng.aspx
+  grants:
+    - Canada Research Chair
+
+- name: New Frontiers in Research Fund
+  short: NFRF
+  logo: nfrf.jpg
+  url: https://www.sshrc-crsh.gc.ca/funding-financement/nfrf-fnfr/index-eng.aspx
+  grants:
+    - Exploration Grant
+
+- name: CIFAR
+  short: CIFAR
+  logo: cifar.jpg
+  url: https://www.cifar.ca
+  grants:
+    - Azrieli Global Scholar Award, Learning in Machines & Brains
+    - Collaboration Catalyst Grant
+
+- name: Alfred P. Sloan Foundation
+  short: Sloan Foundation
+  logo: sloan.jpg
+  url: https://sloan.org/fellowships/
+  grants:
+    - Sloan Research Fellowship in Neuroscience
+
+- name: Google
+  short: Google
+  logo: google.jpg
+  url: https://research.google/outreach/
+  grants:
+    - Faculty Research Award in Computational Neuroscience

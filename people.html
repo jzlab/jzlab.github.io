@@ -1,0 +1,31 @@
+---
+layout: default
+title: People
+redirect_from:
+  - /jzlab_people.html
+  - /about_jz.html
+---
+<header class="page-head">
+  <div class="container">
+    <h1>People</h1>
+    <p>The humans behind the eye. Hover a card.</p>
+  </div>
+</header>
+
+<div class="container sec">
+  {% assign groups = "pi:Principal investigator|postdoc:Postdocs|grad:Graduate students|undergrad:Undergraduates|staff:Staff|alumni:Alumni" | split: "|" %}
+  {% for g in groups %}
+    {% assign key = g | split: ":" | first %}
+    {% assign label = g | split: ":" | last %}
+    {% assign members = site.data.people | where: "group", key %}
+    {% if members.size > 0 %}
+    <section class="group">
+      <h2 class="sec-h">{{ label }}</h2>
+      <div class="cards">
+        {% for person in members %}{% include card.html person=person %}{% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  {% endfor %}
+  <p class="hint">Lab members: add yourself in <code>_data/people.yml</code>. The README explains how.</p>
+</div>

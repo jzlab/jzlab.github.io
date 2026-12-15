@@ -1,0 +1,34 @@
+---
+layout: default
+title: Code
+redirect_from:
+  - /sailcodes.html
+  - /oodscodes.html
+---
+<header class="page-head">
+  <div class="container">
+    <h1>Code</h1>
+    <p>Software from the lab's papers. Free to use; please cite the paper that goes with it.</p>
+  </div>
+</header>
+
+<div class="container sec">
+  <div class="code-grid">
+    {% for c in site.data.code %}
+    <article class="paper code-card" id="{{ c.id }}">
+      <div class="paper-bd">
+        <h2>{{ c.name }}</h2>
+        <p>{% include t.html v=c.summary %}</p>
+        {% if c.language != "" %}<p class="pub-meta">{{ c.language }}</p>{% endif %}
+        <p class="tags">
+          {% assign any = false %}
+          {% for l in c.links %}{% if l[1] and l[1] != "" %}{% assign any = true %}
+            <a class="tag gel{% if l[0] == 'code' %} ch{% endif %}" href="{{ l[1] }}">{{ l[0] | upcase }}</a>
+          {% endif %}{% endfor %}
+          {% unless any %}<span class="todo">TODO: add a code link</span>{% endunless %}
+        </p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</div>

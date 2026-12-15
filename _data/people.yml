@@ -1,0 +1,97 @@
+# One entry per person. Cards appear in this order within each group
+# (kept alphabetical by last name).
+#
+# group: pi | postdoc | grad | undergrad | staff | alumni
+# photo: file name in assets/img/people/ (square, 400px+). Leave out to show initials.
+# Every field except name and group is optional; anything containing "TODO"
+# shows on the site with a striped highlight until it's filled in.
+#
+# - name: Jane Doe
+#   group: grad
+#   role: PhD student
+#   program: Neuroscience PhD
+#   institution: UCLA
+#   since: 2026
+#   studies: Retinal coding
+#   fun_fact: Has never lost a game of lab-meeting trivia
+#   photo: jane-doe.jpg
+#   links:
+#     website: https://...
+#     scholar: https://scholar.google.com/...
+#     github: https://github.com/...
+#
+# Alumni also take now_at:
+# - name: John Doe
+#   group: alumni
+#   role: Postdoc
+#   now_at: Some Institute
+
+# --- PI ---
+- name: Joel Zylberberg
+  group: pi
+  role: Principal investigator
+
+# --- Postdocs ---
+- name: Saad Idrees
+  group: postdoc
+  role: Postdoctoral fellow
+  institution: "TODO: institution"
+  since: "TODO: year"
+  studies: Biophysical models of retinal adaptation   # from the 2024 Nature Communications paper; edit freely
+
+# --- Graduate students ---
+- name: Fazil Ardic
+  group: grad
+  role: PhD student
+  program: "TODO: program"
+  institution: "TODO: institution"
+  since: "TODO: year"
+  studies: "TODO: research focus"
+
+- name: Timothy Henley
+  group: grad
+  role: PhD student
+  program: "TODO: program"
+  institution: "TODO: institution"
+  since: "TODO: year"
+  studies: Somatic and dendritic activity in visual cortex   # from the 2026 bioRxiv preprint
+
+- name: Alex Heyman
+  group: grad
+  role: PhD student
+  program: "TODO: program"
+  institution: "TODO: institution"
+  since: "TODO: year"
+  studies: Reasoning in large language models; neural network pruning   # from the 2024–25 papers
+
+- name: Sakin Kirti
+  group: grad
+  role: PhD student
+  program: "TODO: program"
+  institution: "TODO: institution"
+  since: "TODO: year"
+  studies: Separating signal from nuisance variation in neural representations   # from the 2026 arXiv preprint
+
+- name: Syon Mansur
+  group: grad
+  role: PhD student
+  program: "TODO: program"
+  institution: "TODO: institution"
+  since: "TODO: year"
+  studies: Greedy layer-wise training for self-supervised learning   # from the 2026 preprint
+
+- name: Katheryn Zhou
+  group: grad
+  role: PhD student
+  program: "TODO: program"
+  institution: "TODO: institution"
+  since: "TODO: year"
+  studies: "TODO: research focus"
+
+# --- Staff ---
+- name: Leily Nourbakhsh
+  group: staff
+  role: Research assistant
+  institution: UCLA
+  since: "TODO: year"
+  studies: "TODO: research focus"

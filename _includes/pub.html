@@ -1,0 +1,16 @@
+{% assign p = include.pub %}
+<li class="pub">
+  {% if p.selected %}<span class="burst star" title="Selected"><span class="sr">Selected</span></span>{% else %}<span></span>{% endif %}
+  <div>
+    <p class="pub-title">{{ p.title }}</p>
+    <p class="pub-meta">{{ p.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }} ·<i>{{ p.venue }}</i>, {{ p.year }}</p>
+    {% if p.links %}
+    <p class="tags">
+      {% for l in p.links %}{% if l[1] and l[1] != "" %}
+        {% case l[0] %}{% when "code" %}{% assign tone = "ch" %}{% when "preprint" %}{% assign tone = "or" %}{% else %}{% assign tone = "" %}{% endcase %}
+        <a class="tag gel {{ tone }}" href="{{ l[1] }}">{{ l[0] | upcase }}</a>
+      {% endif %}{% endfor %}
+    </p>
+    {% endif %}
+  </div>
+</li>

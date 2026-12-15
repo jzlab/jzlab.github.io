@@ -1,0 +1,9 @@
+# Newest first. The homepage shows the top 3; news.html shows everything.
+# date: YYYY-MM-DD     link: optional
+#
+# - date: 2026-11-01
+#   text: Paper accepted at NeurIPS!
+#   link: /publications.html
+
+- date: 2026-11-17   # TODO: set to launch day
+  text: The lab website gets a glossy new look. Try clicking anywhere on the homepage.

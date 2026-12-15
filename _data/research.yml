@@ -1,0 +1,79 @@
+# Research themes (homepage loop + Research page). Written from the lab's publication list; edit freely.
+#
+# side: brain | ml   → which side of the homepage loop the theme sits on
+# color: blue | orange | charcoal
+# icon: eye | neuron | wave | network | compare
+# short: one sentence for the homepage; long: a paragraph for the Research page.
+# Tag papers in _data/publications.yml with `theme: <id>` to list them under a theme.
+
+- id: retina
+  side: brain
+  title: Vision and the retina
+  icon: eye
+  color: blue
+  short: How populations of retinal neurons encode the visual world, and how models can predict and steer their activity.
+  long: >-
+    The retina is a window onto how neural circuits turn raw sensory input into useful signals.
+    We ask how populations of retinal ganglion cells jointly represent images and motion, why
+    their correlated activity matters for what the rest of the brain can read out, and how
+    adaptation keeps the retina working as conditions change. We also build models that predict
+    retinal responses well enough to run in reverse: designing visual stimuli that selectively
+    drive particular cell types, a step toward non-invasive ways of manipulating retinal activity.
+
+- id: coding
+  side: brain
+  title: Neural population codes
+  icon: neuron
+  color: orange
+  short: What principles explain how groups of neurons represent information, and why their activity looks the way it does.
+  long: >-
+    Neurons rarely act alone, so we study coding at the level of populations. Which patterns of
+    shared variability help or hurt the information a population carries? How do connectivity,
+    nonlinearities and tuning shape those patterns, and what do seemingly untuned neurons
+    contribute? We use theory, from efficient and sparse coding to information theory and
+    statistical models of spiking, to explain features of real neural data, including how codes
+    are transformed as signals pass between brain areas such as the thalamus and visual cortex.
+
+- id: learning
+  side: brain
+  title: Learning in cortical circuits
+  icon: wave
+  color: blue
+  short: How cortex learns from experience and surprise, and how circuits hold information over time.
+  long: >-
+    Brains learn continuously, using only the information available locally at each synapse.
+    We ask which learning rules could produce the representations we see in cortex, how
+    responses to unexpected stimuli change as animals gain experience, and whether different
+    parts of a neuron, such as its cell body and its distal dendrites, carry different learning
+    signals. We are also interested in how circuits sustain activity to hold information in
+    short-term and working memory.
+
+- id: ml
+  side: ml
+  title: Brain-inspired machine learning
+  icon: network
+  color: charcoal
+  short: What neuroscience can teach machine learning about learning efficiently, robustly and without end-to-end backpropagation.
+  long: >-
+    Brains learn robust, general representations with local learning rules and little
+    supervision. We ask which of those ingredients would make artificial networks better.
+    Can networks trained to mimic the statistics of neural activity recognize objects more
+    robustly? Can layer-by-layer, self-supervised training rival end-to-end backpropagation?
+    How finely can a network be pruned, and what does that reveal about where its knowledge
+    lives? We also probe the limits of today's large language models, asking where and why
+    their reasoning breaks down.
+
+- id: compare
+  side: ml
+  title: Comparing brains and models
+  icon: compare
+  color: orange
+  short: Using machine learning to read out, model and compare representations in brains and artificial networks.
+  long: >-
+    Deep networks give neuroscience new tools, and raise new questions. How should we measure
+    whether a model and a brain represent the world in the same way, and how do we correct the
+    biases in common similarity measures? Which concepts can be decoded from human brain
+    activity with image-language foundation models? How should experiments and datasets be
+    designed to best constrain models of vision and language? And how can we separate the
+    signal we care about from nuisance variation? We also take these tools to the clinic, for
+    example classifying sleep stages from deep-brain recordings in people with Parkinson's disease.
